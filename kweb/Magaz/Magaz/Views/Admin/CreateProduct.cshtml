@@ -1,0 +1,115 @@
+﻿@model ProductViewModel
+
+@{
+    ViewData["Title"] = "Создать товар";
+}
+
+<h2>Создать товар</h2>
+
+<form asp-action="CreateProduct" method="post">
+    <div class="form-group">
+        <label>Категория</label>
+        <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control" id="categorySelect"></select>
+    </div>
+
+    <div class="form-group">
+        <label>Название</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Бренд</label>
+        <input asp-for="Brand" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Цена</label>
+        <input asp-for="Price" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Описание</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+    <div class="form-group">
+        <label>URL картинки</label>
+        <input asp-for="ProductUrl" class="form-control" />
+    </div>
+
+    <!-- ===== LAPTOP ===== -->
+    <div class="category-fields" id="laptopFields" style="display:none;">
+        <h4>Параметры ноутбука</h4>
+        <input asp-for="GPU" placeholder="GPU" class="form-control" />
+        <input asp-for="CPU" placeholder="CPU" class="form-control" />
+        <input asp-for="RAM" placeholder="RAM" class="form-control" />
+        <input asp-for="Storage" placeholder="Storage" class="form-control" />
+        <input asp-for="Os" placeholder="OS" class="form-control" />
+        <input asp-for="ScreenSize" placeholder="ScreenSize" class="form-control" />
+        <input asp-for="Length" placeholder="Length" class="form-control" />
+        <input asp-for="Width" placeholder="Width" class="form-control" />
+        <input asp-for="Height" placeholder="Height" class="form-control" />
+        <input asp-for="Weight" placeholder="Weight" class="form-control" />
+    </div>
+
+    <!-- ===== COMPUTER ===== -->
+    <div class="category-fields" id="computerFields" style="display:none;">
+        <h4>Параметры компьютера</h4>
+        <input asp-for="GPU" placeholder="GPU" class="form-control" />
+        <input asp-for="CPU" placeholder="CPU" class="form-control" />
+        <input asp-for="RAM" placeholder="RAM" class="form-control" />
+        <input asp-for="Storage" placeholder="Storage" class="form-control" />
+        <input asp-for="Motherboard" placeholder="Motherboard" class="form-control" />
+        <input asp-for="Os" placeholder="OS" class="form-control" />
+        <input asp-for="Length" placeholder="Length" class="form-control" />
+        <input asp-for="Width" placeholder="Width" class="form-control" />
+        <input asp-for="Height" placeholder="Height" class="form-control" />
+    </div>
+
+    <!-- ===== PHONE / TABLET ===== -->
+    <div class="category-fields" id="phoneFields" style="display:none;">
+        <h4>Параметры телефона / планшета</h4>
+        <input asp-for="ScreenSize" placeholder="ScreenSize" class="form-control" />
+        <input asp-for="ScreenType" placeholder="ScreenType" class="form-control" />
+        <input asp-for="Os" placeholder="OS" class="form-control" />
+        <input asp-for="OsVersion" placeholder="OS Version" class="form-control" />
+        <input asp-for="Storage" placeholder="Storage" class="form-control" />
+        <input asp-for="Length" placeholder="Length" class="form-control" />
+        <input asp-for="Width" placeholder="Width" class="form-control" />
+        <input asp-for="Height" placeholder="Height" class="form-control" />
+        <input asp-for="Weight" placeholder="Weight" class="form-control" />
+        <input asp-for="ChargingInterface" placeholder="Charging Interface" class="form-control" />
+    </div>
+
+    <!-- ===== TV ===== -->
+    <div class="category-fields" id="tvFields" style="display:none;">
+        <h4>Параметры ТВ</h4>
+        <input asp-for="TvScreenSize" placeholder="ScreenSize" class="form-control" />
+        <input asp-for="TvScreenType" placeholder="ScreenType" class="form-control" />
+        <input asp-for="ScreenResolution" placeholder="Resolution" class="form-control" />
+        <input asp-for="SmartTv" placeholder="Smart TV" class="form-control" />
+        <input asp-for="Ports" placeholder="Ports" class="form-control" />
+    </div>
+
+    <!-- ===== AUDIO ===== -->
+    <div class="category-fields" id="audioFields" style="display:none;">
+        <h4>Параметры аудиоустройства</h4>
+        <input asp-for="AudioType" placeholder="AudioType" class="form-control" />
+        <input asp-for="Power" placeholder="Power" class="form-control" />
+        <input asp-for="Connectivity" placeholder="Connectivity" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Создать</button>
+</form>
+
+@section Scripts {
+<script>
+    document.getElementById("categorySelect").addEventListener("change", function () {
+        document.querySelectorAll(".category-fields").forEach(div => div.style.display = "none");
+
+        const val = this.value;
+        if (val == 1) document.getElementById("laptopFields").style.display = "block";
+        if (val == 2) document.getElementById("computerFields").style.display = "block";
+        if (val == 3) document.getElementById("phoneFields").style.display = "block";
+        if (val == 4) document.getElementById("tvFields").style.display = "block";
+        if (val == 5) document.getElementById("audioFields").style.display = "block";
+        if (val == 6) document.getElementById("phoneFields").style.display = "block"; // Tablets
+    });
+</script>
+}

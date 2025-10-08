@@ -1,0 +1,375 @@
+﻿@model Magaz.Models.Product
+@{
+    ViewData["Title"] = Model.Name;
+    bool isAuthenticated = User.Identity.IsAuthenticated;
+
+    // Получаем данные из ViewBag
+    var details = ViewBag.Details;
+    var reviews = ViewBag.Reviews as List<Magaz.Models.Review> ?? new List<Magaz.Models.Review>();
+    var averageRating = ViewBag.AverageRating ?? 0;
+    var reviewCount = ViewBag.ReviewCount ?? 0;
+}
+
+<div class="container py-5">
+    <div class="row g-4">
+        <!-- Хлебные крошки -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="@Url.Action("Catalog", "Catalog")">Каталог</a></li>
+                @if (Model.Category != null)
+                {
+                    <li class="breadcrumb-item"><a href="@Url.Action("Catalog", "Catalog", new { categoryId = Model.Category.IdCategory })">@Model.Category.NameCategory</a></li>
+                }
+                <li class="breadcrumb-item active" aria-current="page">@Model.Name</li>
+            </ol>
+        </nav>
+
+        <!-- Изображение товара -->
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm">
+                <div class="ratio ratio-1x1 bg-light">
+                    <img src="@Model.ProductUrl" class="card-img-top p-3 object-fit-contain" alt="@Model.Name" onerror="this.src='https://via.placeholder.com/600?text=No+Image'">
+                </div>
+            </div>
+        </div>
+
+        <!-- Информация о товаре -->
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                    <h1 class="h2 fw-bold mb-3">@Model.Name</h1>
+
+                    <!-- Бренд -->
+                    @if (!string.IsNullOrEmpty(Model.Brand))
+                    {
+                        <div class="mb-2">
+                            <span class="text-muted">Бренд: </span>
+                            <span class="fw-medium">@Model.Brand</span>
+                        </div>
+                    }
+
+                    <!-- Цена -->
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="h4 text-danger fw-bold me-3">@Model.Price.ToString("N2") ₽</span>
+                        @if (Model.Price < 10000)
+                        {
+                            <span class="badge bg-success">Выгодно</span>
+                        }
+                    </div>
+
+                    <!-- Рейтинг и количество отзывов -->
+                    <div class="mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="rating-stars me-2">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    if (i <= Math.Round(averageRating))
+                                    {
+                                        <span class="fa fa-star text-warning"></span>
+                                    }
+                                    else
+                                    {
+                                        <span class="fa fa-star-o text-warning"></span>
+                                    }
+                                }
+                            </div>
+                            @if (reviewCount > 0)
+                            {
+                                <small class="text-muted">
+                                    <a href="@Url.Action("ReviewsList", "Reviews", new { productId = Model.IdProduct })"
+                                       class="text-decoration-none">
+                                        @reviewCount @(reviewCount == 1 ? "отзыв" : reviewCount < 5 ? "отзыва" : "отзывов")
+                                    </a>
+                                </small>
+                            }
+                            else
+                            {
+                                <small class="text-muted">
+                                    <a href="@Url.Action("ReviewsList", "Reviews", new { productId = Model.IdProduct })"
+                                       class="text-decoration-none">
+                                        Нет отзывов
+                                    </a>
+                                </small>
+                            }
+                        </div>
+                        @if (reviewCount > 0)
+                        {
+                            <small class="text-muted">Средняя оценка: @averageRating.ToString("0.0")</small>
+                        }
+                    </div>
+
+                    <!-- Описание -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2">Описание:</h5>
+                        <p class="text-muted">@(string.IsNullOrEmpty(Model.Description) ? "Описание отсутствует" : Model.Description)</p>
+                    </div>
+
+                    <!-- Характеристики в зависимости от категории -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2">Характеристики:</h5>
+                        <div class="row">
+                            @if (details != null)
+                            {
+                                @if (details is Magaz.Models.Laptop laptop)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Процессор:</strong> @laptop.Cpu</div>
+                                    <div class="col-md-6 mb-2"><strong>Видеокарта:</strong> @laptop.Gpu</div>
+                                    <div class="col-md-6 mb-2"><strong>Оперативная память:</strong> @laptop.Ram ГБ</div>
+                                    <div class="col-md-6 mb-2"><strong>Накопитель:</strong> @laptop.Storage</div>
+                                    <div class="col-md-6 mb-2"><strong>Операционная система:</strong> @laptop.Os</div>
+                                    <div class="col-md-6 mb-2"><strong>Диагональ экрана:</strong> @laptop.ScreenSize</div>
+                                    <div class="col-md-6 mb-2"><strong>Размеры:</strong> @laptop.Length x @laptop.Width x @laptop.Height см</div>
+                                    <div class="col-md-6 mb-2"><strong>Вес:</strong> @laptop.Weight кг</div>
+                                }
+                                else if (details is Magaz.Models.Computer computer)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Процессор:</strong> @computer.Cpu</div>
+                                    <div class="col-md-6 mb-2"><strong>Видеокарта:</strong> @computer.Gpu</div>
+                                    <div class="col-md-6 mb-2"><strong>Оперативная память:</strong> @computer.Ram ГБ</div>
+                                    <div class="col-md-6 mb-2"><strong>Накопитель:</strong> @computer.Storage</div>
+                                    <div class="col-md-6 mb-2"><strong>Материнская плата:</strong> @computer.Motherboard</div>
+                                    <div class="col-md-6 mb-2"><strong>Операционная система:</strong> @computer.Os</div>
+                                    <div class="col-md-6 mb-2"><strong>Размеры:</strong> @computer.Length x @computer.Width x @computer.Height см</div>
+                                }
+                                else if (details is Magaz.Models.Phone phone)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Диагональ экрана:</strong> @phone.ScreenSize</div>
+                                    <div class="col-md-6 mb-2"><strong>Тип экрана:</strong> @phone.ScreenType</div>
+                                    <div class="col-md-6 mb-2"><strong>Операционная система:</strong> @phone.Os</div>
+                                    <div class="col-md-6 mb-2"><strong>Версия ОС:</strong> @phone.OsVersion</div>
+                                    <div class="col-md-6 mb-2"><strong>Память:</strong> @phone.Storage</div>
+                                    <div class="col-md-6 mb-2"><strong>Размеры:</strong> @phone.Length x @phone.Width x @phone.Height см</div>
+                                    <div class="col-md-6 mb-2"><strong>Вес:</strong> @phone.Weight г</div>
+                                    <div class="col-md-6 mb-2"><strong>Интерфейс зарядки:</strong> @phone.ChargingInterface</div>
+                                }
+                                else if (details is Magaz.Models.Tv tv)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Диагональ экрана:</strong> @tv.ScreenSize дюймов</div>
+                                    <div class="col-md-6 mb-2"><strong>Тип экрана:</strong> @tv.ScreenType</div>
+                                    <div class="col-md-6 mb-2"><strong>Разрешение экрана:</strong> @tv.ScreenResolution</div>
+                                    <div class="col-md-6 mb-2"><strong>Smart TV:</strong> @tv.SmartTv</div>
+                                    <div class="col-md-6 mb-2"><strong>Количество портов:</strong> @tv.Ports</div>
+                                }
+                                else if (details is Magaz.Models.AudioDevice audio)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Тип аудиоустройства:</strong> @audio.AudioType</div>
+                                    <div class="col-md-6 mb-2"><strong>Мощность:</strong> @audio.Power Вт</div>
+                                    <div class="col-md-6 mb-2"><strong>Подключение:</strong> @audio.Connectivity</div>
+                                }
+                                else if (details is Magaz.Models.Tablet tablet)
+                                {
+                                    <div class="col-md-6 mb-2"><strong>Диагональ экрана:</strong> @tablet.ScreenSize дюймов</div>
+                                    <div class="col-md-6 mb-2"><strong>Тип экрана:</strong> @tablet.ScreenType</div>
+                                    <div class="col-md-6 mb-2"><strong>Операционная система:</strong> @tablet.Os</div>
+                                    <div class="col-md-6 mb-2"><strong>Версия ОС:</strong> @tablet.OsVersion</div>
+                                    <div class="col-md-6 mb-2"><strong>Память:</strong> @tablet.Storage</div>
+                                    <div class="col-md-6 mb-2"><strong>Размеры:</strong> @tablet.Length x @tablet.Width x @tablet.Height см</div>
+                                    <div class="col-md-6 mb-2"><strong>Вес:</strong> @tablet.Weight г</div>
+                                    <div class="col-md-6 mb-2"><strong>Интерфейс зарядки:</strong> @tablet.ChargingInterface</div>
+                                }
+                            }
+                            else
+                            {
+                                <div class="col-12">
+                                    <p class="text-muted">Характеристики недоступны</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Управление количеством и добавление в корзину -->
+                    <div class="mb-4">
+                        <div class="row g-2">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Количество</label>
+                                <div class="input-group">
+                                    <button type="button" class="btn btn-outline-secondary" onclick="decreaseQuantity()">-</button>
+                                    <input type="number" class="form-control text-center" value="1" min="1" id="quantityInput" name="quantity">
+                                    <button type="button" class="btn btn-outline-secondary" onclick="increaseQuantity()">+</button>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 d-flex align-items-end">
+                                <button type="button" class="btn btn-success bg-dark-green text-white w-100" onclick="addToCart()">
+                                    <i class="fas fa-shopping-cart me-2"></i>В корзину
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Добавление в сравнение -->
+                    <a href="@Url.Action("Add", "Compare", new { id = Model.IdProduct, returnUrl = Context.Request.Path })"
+                       class="btn btn-outline-primary w-100 mb-2">
+                        <i class="fas fa-balance-scale me-2"></i>Сравнить
+                    </a>
+
+                    <!-- Добавление в избранное -->
+                    <div class="d-flex gap-2 mb-4">
+                        @if (isAuthenticated)
+                        {
+                            <form asp-controller="Favorites" asp-action="AddToFavorites" method="post">
+                                <input type="hidden" name="productId" value="@Model.IdProduct" />
+                                <button type="submit" class="btn btn-outline-danger w-100">
+                                    <i class="far fa-heart me-2"></i>В избранное
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a href="@Url.Action("Autorization", "Account")" class="btn btn-outline-danger w-100">
+                                <i class="far fa-heart me-2"></i>В избранное
+                            </a>
+                        }
+                    </div>
+
+                    <!-- Ссылка на все отзывы -->
+                    <div class="text-center">
+                        <a href="@Url.Action("ReviewsList", "Reviews", new { productId = Model.IdProduct })"
+                           class="btn btn-outline-secondary btn-sm">
+                            <i class="fas fa-comments me-1"></i>
+                            @if (reviewCount > 0)
+                            {
+                                @:Посмотреть все отзывы (@reviewCount)
+                            }
+                            else
+                            {
+                                @:Написать первый отзыв
+                            }
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Уведомления -->
+@if (TempData["SuccessMessage"] != null || TempData["ErrorMessage"] != null)
+{
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1055">
+        <div class="toast align-items-center text-white @((TempData["SuccessMessage"] != null ? "bg-success" : "bg-danger")) show" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                @{
+                    var message = TempData["SuccessMessage"] ?? TempData["ErrorMessage"];
+                }
+                <div class="toast-body">
+                    @message
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+}
+
+@section Styles {
+    <style>
+        .bg-dark-green {
+            background-color: #006400;
+            border-color: #006400;
+        }
+
+            .bg-dark-green:hover {
+                background-color: #004d00;
+                border-color: #004d00;
+            }
+
+        .characteristics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .rating-stars {
+            font-size: 1.2rem;
+        }
+
+        .fa-star, .fa-star-o {
+            color: #ffc107;
+        }
+    </style>
+}
+
+@section Scripts {
+    <script>
+        const isAuthenticated = @(isAuthenticated.ToString().ToLower());
+
+        function decreaseQuantity() {
+            const input = document.getElementById('quantityInput');
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function increaseQuantity() {
+            const input = document.getElementById('quantityInput');
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function addToCart() {
+            if (!isAuthenticated) {
+                window.location.href = '@Url.Action("Autorization", "Account")';
+                return;
+            }
+
+            const productId = @Model.IdProduct;
+            const quantity = document.getElementById('quantityInput').value;
+
+            fetch('@Url.Action("AddToCart", "Basket")', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value
+                },
+                body: `productId=${productId}&quantity=${quantity}`
+            })
+            .then(res => res.json())
+            .then(data => {
+                showToast(data.message, data.success);
+            })
+            .catch(err => {
+                console.error(err);
+                showToast("Произошла ошибка при добавлении в корзину", false);
+            });
+        }
+
+        function showToast(message, isSuccess) {
+            // Создаем или находим контейнер для тостов
+            let toastContainer = document.querySelector('.toast-container');
+            if (!toastContainer) {
+                toastContainer = document.createElement('div');
+                toastContainer.className = 'toast-container position-fixed bottom-0 end-0 p-3';
+                toastContainer.style.zIndex = 1055;
+                document.body.appendChild(toastContainer);
+            }
+
+            // Создаем toast
+            const toast = document.createElement('div');
+            toast.className = `toast align-items-center text-white ${isSuccess ? 'bg-success' : 'bg-danger'}`;
+            toast.role = 'alert';
+            toast.innerHTML = `
+                <div class="d-flex">
+                    <div class="toast-body">${message}</div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            `;
+
+            toastContainer.appendChild(toast);
+            const bsToast = new bootstrap.Toast(toast);
+            bsToast.show();
+
+            // Удаляем toast после скрытия
+            toast.addEventListener('hidden.bs.toast', () => {
+                toast.remove();
+            });
+        }
+
+        // Инициализация существующих тостов при загрузке страницы
+        window.addEventListener('DOMContentLoaded', () => {
+            const toastEl = document.querySelector('.toast');
+            if (toastEl) {
+                const bsToast = new bootstrap.Toast(toastEl);
+                bsToast.show();
+            }
+        });
+    </script>
+}

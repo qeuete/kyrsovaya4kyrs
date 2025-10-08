@@ -1,0 +1,200 @@
+﻿@model List<Magaz.Models.Product>
+
+@{
+    ViewData["Title"] = "Сравнение товаров";
+
+    // Получаем детали товаров из ViewBag
+    var product1Details = ViewBag.Product1Details;
+    var product2Details = ViewBag.Product2Details;
+
+    // Определяем тип деталей для правильного отображения характеристик
+    var detailsType = product1Details?.GetType().Name ?? "";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center">Сравнение товаров</h2>
+
+    @if (ViewBag.Message != null)
+    {
+        <div class="alert alert-info">
+            <i class="fas fa-info-circle me-2"></i>@ViewBag.Message
+            <a href="@Url.Action("Catalog", "Catalog")" class="btn btn-sm btn-outline-primary ms-3">Перейти в каталог</a>
+        </div>
+    }
+    else if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            <i class="fas fa-exclamation-triangle me-2"></i>@ViewBag.Error
+            <div class="mt-2">
+                <a href="@Url.Action("Clear", "Compare")" class="btn btn-warning btn-sm">Очистить список сравнения</a>
+                <a href="@Url.Action("Catalog", "Catalog")" class="btn btn-primary btn-sm ms-2">Перейти в каталог</a>
+            </div>
+        </div>
+    }
+    else if (Model.Count == 2)
+    {
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3>Сравнение товаров</h3>
+            <a href="@Url.Action("Clear", "Compare")" class="btn btn-outline-danger">
+                <i class="fas fa-trash me-2"></i>Очистить сравнение
+            </a>
+        </div>
+
+        <!-- Основная информация о товарах -->
+        <div class="row mb-4">
+            <div class="col-md-6 text-center border-end">
+                <div class="card h-100 border-0">
+                    <div class="card-body">
+                        <h4>@Model[0].Name</h4>
+                        <img src="@Model[0].ProductUrl" class="img-fluid mb-3" style="max-height: 200px; object-fit: contain;"
+                             alt="@Model[0].Name" onerror="this.src='https://via.placeholder.com/300?text=No+Image'" />
+                        <p class="text-muted">@(string.IsNullOrEmpty(Model[0].Description) ? "Описание отсутствует" : Model[0].Description)</p>
+                        <div class="h3 text-danger fw-bold">@Model[0].Price.ToString("N2") ₽</div>
+                        <a href="@Url.Action("Remove", "Compare", new { id = Model[0].IdProduct })"
+                           class="btn btn-outline-secondary btn-sm mt-2">
+                            <i class="fas fa-times me-1"></i>Удалить
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 text-center">
+                <div class="card h-100 border-0">
+                    <div class="card-body">
+                        <h4>@Model[1].Name</h4>
+                        <img src="@Model[1].ProductUrl" class="img-fluid mb-3" style="max-height: 200px; object-fit: contain;"
+                             alt="@Model[1].Name" onerror="this.src='https://via.placeholder.com/300?text=No+Image'" />
+                        <p class="text-muted">@(string.IsNullOrEmpty(Model[1].Description) ? "Описание отсутствует" : Model[1].Description)</p>
+                        <div class="h3 text-danger fw-bold">@Model[1].Price.ToString("N2") ₽</div>
+                        <a href="@Url.Action("Remove", "Compare", new { id = Model[1].IdProduct })"
+                           class="btn btn-outline-secondary btn-sm mt-2">
+                            <i class="fas fa-times me-1"></i>Удалить
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Таблица характеристик -->
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="fas fa-list-alt me-2"></i>Характеристики</h5>
+            </div>
+            <div class="card-body p-0">
+                <table class="table table-bordered table-striped mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width: 25%;">Характеристика</th>
+                            <th style="width: 37.5%;">@Model[0].Name</th>
+                            <th style="width: 37.5%;">@Model[1].Name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Основные характеристики -->
+                        <tr>
+                            <td><strong>Цена</strong></td>
+                            <td>@Model[0].Price.ToString("N2") ₽</td>
+                            <td>@Model[1].Price.ToString("N2") ₽</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Бренд</strong></td>
+                            <td>@(string.IsNullOrEmpty(Model[0].Brand) ? "Не указан" : Model[0].Brand)</td>
+                            <td>@(string.IsNullOrEmpty(Model[1].Brand) ? "Не указан" : Model[1].Brand)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Категория</strong></td>
+                            <td>@(Model[0].Category?.NameCategory ?? "Не указана")</td>
+                            <td>@(Model[1].Category?.NameCategory ?? "Не указана")</td>
+                        </tr>
+
+                        <!-- Детальные характеристики в зависимости от типа товара -->
+                        @if (product1Details is Magaz.Models.Laptop laptop1 && product2Details is Magaz.Models.Laptop laptop2)
+                        {
+                            <tr><td><strong>Процессор</strong></td><td>@laptop1.Cpu</td><td>@laptop2.Cpu</td></tr>
+                            <tr><td><strong>Видеокарта</strong></td><td>@laptop1.Gpu</td><td>@laptop2.Gpu</td></tr>
+                            <tr><td><strong>Оперативная память</strong></td><td>@laptop1.Ram ГБ</td><td>@laptop2.Ram ГБ</td></tr>
+                            <tr><td><strong>Накопитель</strong></td><td>@laptop1.Storage</td><td>@laptop2.Storage</td></tr>
+                            <tr><td><strong>Операционная система</strong></td><td>@laptop1.Os</td><td>@laptop2.Os</td></tr>
+                            <tr><td><strong>Диагональ экрана</strong></td><td>@laptop1.ScreenSize</td><td>@laptop2.ScreenSize</td></tr>
+                        }
+                        else if (product1Details is Magaz.Models.Computer computer1 && product2Details is Magaz.Models.Computer computer2)
+                        {
+                            <tr><td><strong>Процессор</strong></td><td>@computer1.Cpu</td><td>@computer2.Cpu</td></tr>
+                            <tr><td><strong>Видеокарта</strong></td><td>@computer1.Gpu</td><td>@computer2.Gpu</td></tr>
+                            <tr><td><strong>Оперативная память</strong></td><td>@computer1.Ram ГБ</td><td>@computer2.Ram ГБ</td></tr>
+                            <tr><td><strong>Накопитель</strong></td><td>@computer1.Storage</td><td>@computer2.Storage</td></tr>
+                            <tr><td><strong>Материнская плата</strong></td><td>@computer1.Motherboard</td><td>@computer2.Motherboard</td></tr>
+                            <tr><td><strong>Операционная система</strong></td><td>@computer1.Os</td><td>@computer2.Os</td></tr>
+                        }
+                        else if (product1Details is Magaz.Models.Phone phone1 && product2Details is Magaz.Models.Phone phone2)
+                        {
+                            <tr><td><strong>Диагональ экрана</strong></td><td>@phone1.ScreenSize</td><td>@phone2.ScreenSize</td></tr>
+                            <tr><td><strong>Тип экрана</strong></td><td>@phone1.ScreenType</td><td>@phone2.ScreenType</td></tr>
+                            <tr><td><strong>Операционная система</strong></td><td>@phone1.Os</td><td>@phone2.Os</td></tr>
+                            <tr><td><strong>Версия ОС</strong></td><td>@phone1.OsVersion</td><td>@phone2.OsVersion</td></tr>
+                            <tr><td><strong>Память</strong></td><td>@phone1.Storage</td><td>@phone2.Storage</td></tr>
+                            <tr><td><strong>Интерфейс зарядки</strong></td><td>@phone1.ChargingInterface</td><td>@phone2.ChargingInterface</td></tr>
+                        }
+                        else if (product1Details is Magaz.Models.Tv tv1 && product2Details is Magaz.Models.Tv tv2)
+                        {
+                            <tr><td><strong>Диагональ экрана</strong></td><td>@tv1.ScreenSize дюймов</td><td>@tv2.ScreenSize дюймов</td></tr>
+                            <tr><td><strong>Тип экрана</strong></td><td>@tv1.ScreenType</td><td>@tv2.ScreenType</td></tr>
+                            <tr><td><strong>Разрешение экрана</strong></td><td>@tv1.ScreenResolution</td><td>@tv2.ScreenResolution</td></tr>
+                            <tr><td><strong>Smart TV</strong></td><td>@tv1.SmartTv</td><td>@tv2.SmartTv</td></tr>
+                            <tr><td><strong>Количество портов</strong></td><td>@tv1.Ports</td><td>@tv2.Ports</td></tr>
+                        }
+                        else if (product1Details is Magaz.Models.AudioDevice audio1 && product2Details is Magaz.Models.AudioDevice audio2)
+                        {
+                            <tr><td><strong>Тип аудиоустройства</strong></td><td>@audio1.AudioType</td><td>@audio2.AudioType</td></tr>
+                            <tr><td><strong>Мощность</strong></td><td>@audio1.Power Вт</td><td>@audio2.Power Вт</td></tr>
+                            <tr><td><strong>Подключение</strong></td><td>@audio1.Connectivity</td><td>@audio2.Connectivity</td></tr>
+                        }
+                        else if (product1Details is Magaz.Models.Tablet tablet1 && product2Details is Magaz.Models.Tablet tablet2)
+                        {
+                            <tr><td><strong>Диагональ экрана</strong></td><td>@tablet1.ScreenSize дюймов</td><td>@tablet2.ScreenSize дюймов</td></tr>
+                            <tr><td><strong>Тип экрана</strong></td><td>@tablet1.ScreenType</td><td>@tablet2.ScreenType</td></tr>
+                            <tr><td><strong>Операционная система</strong></td><td>@tablet1.Os</td><td>@tablet2.Os</td></tr>
+                            <tr><td><strong>Версия ОС</strong></td><td>@tablet1.OsVersion</td><td>@tablet2.OsVersion</td></tr>
+                            <tr><td><strong>Память</strong></td><td>@tablet1.Storage</td><td>@tablet2.Storage</td></tr>
+                            <tr><td><strong>Интерфейс зарядки</strong></td><td>@tablet1.ChargingInterface</td><td>@tablet2.ChargingInterface</td></tr>
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="3" class="text-center text-muted">
+                                    <i class="fas fa-exclamation-triangle me-2"></i>
+                                    Детальные характеристики недоступны для сравнения
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Кнопки действий -->
+        <div class="mt-4 text-center">
+            <a href="@Url.Action("Catalog", "Catalog")" class="btn btn-primary me-2">
+                <i class="fas fa-shopping-bag me-2"></i>Продолжить покупки
+            </a>
+            <a href="@Url.Action("Clear", "Compare")" class="btn btn-outline-secondary">
+                <i class="fas fa-sync me-2"></i>Начать новое сравнение
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            <i class="fas fa-balance-scale fa-3x mb-3 text-warning"></i>
+            <h4>Недостаточно товаров для сравнения</h4>
+            <p class="mb-3">Добавьте два товара в сравнение, чтобы увидеть их характеристики.</p>
+            <div>
+                <a href="@Url.Action("Catalog", "Catalog")" class="btn btn-primary me-2">
+                    <i class="fas fa-search me-2"></i>Перейти в каталог
+                </a>
+                <a href="@Url.Action("Clear", "Compare")" class="btn btn-outline-secondary">
+                    <i class="fas fa-trash me-2"></i>Очистить список
+                </a>
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,49 @@
+﻿@model IEnumerable<Magaz.Models.UserAddress>
+
+<div class="profile-container">
+    <div class="profile-menu">
+        <ul>
+            <li><a href="@Url.Action("Index", "Profile")">Данные</a></li>
+            <li><a href="@Url.Action("Addresses", "Profile")">Адреса</a></li>
+        </ul>
+    </div>
+
+    <div class="profile-content">
+        <h2>Адреса</h2>
+        @if (!Model.Any())
+        {
+            <p>Список адресов пуст <button id="addAddressBtn">+</button></p>
+        }
+        else
+        {
+            foreach (var addr in Model)
+            {
+                <div class="address-item">
+                    <p>@addr.City, @addr.Street, @addr.House @addr.Apartament</p>
+                    <p>@addr.CourierComment</p>
+                    <button class="editAddressBtn" data-id="@addr.IdAddress">Редактировать</button>
+                </div>
+            }
+            <button id="addAddressBtn">Добавить адрес</button>
+        }
+
+        <div id="newAddressForm" style="display:none;">
+            <form asp-action="AddAddress" method="post">
+                <input type="text" name="City" placeholder="Город" required />
+                <input type="text" name="Street" placeholder="Улица" required />
+                <input type="text" name="House" placeholder="Дом" required />
+                <input type="text" name="Apartament" placeholder="Квартира" />
+                <input type="text" name="CourierComment" placeholder="Комментарий для курьера" />
+                <button type="submit">Сохранить</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script>
+        document.getElementById('addAddressBtn').addEventListener('click', function(){
+            document.getElementById('newAddressForm').style.display = 'block';
+        });
+    </script>
+}

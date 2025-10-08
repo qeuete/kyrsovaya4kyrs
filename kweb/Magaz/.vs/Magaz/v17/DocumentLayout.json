@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kyrsovaya\\kweb\\Magaz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\basket\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\basket\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\order\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\order\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\catalog\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\catalog\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\catalog\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\catalog\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\models\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\models\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\wwwroot\\css\\reviews.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\wwwroot\\css\\reviews.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\shared\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\shared\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\account\\autorization.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\account\\autorization.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\services\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\services\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\models\\tehnicalshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\models\\tehnicalshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\controllers\\salesreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\controllers\\salesreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|d:\\kyrsovaya\\kweb\\magaz\\magaz\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDE5BD-DE70-4051-957F-ABE7629C84E7}|Magaz\\Magaz.csproj|solutionrelative:magaz\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Magaz\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Magaz\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwEQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:58:18.031Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Order\\List.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Order\\List.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Order\\List.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Order\\List.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:58:24.49Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "Magaz\\Controllers\\BasketController.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "Magaz\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAiwKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:50:09.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Basket\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Basket\\Cart.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Basket\\Cart.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Basket\\Cart.cshtml",
+              "ViewState": "AgIAANoAAAAAAAAAAADwvwMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T09:41:51.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Magaz\\Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Magaz\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:54:49.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DetailsProduct.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Catalog\\DetailsProduct.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Catalog\\DetailsProduct.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Catalog\\DetailsProduct.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Catalog\\DetailsProduct.cshtml",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAmwCEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T09:48:47.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Order\\Details.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:58:22.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Catalog.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Catalog\\Catalog.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Catalog\\Catalog.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Catalog\\Catalog.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Catalog\\Catalog.cshtml",
+              "ViewState": "AgIAABQBAAAAAAAAAAAAADoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T09:58:02.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Magaz\\Models\\CreateReviewDto.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\CreateReviewDto.cs",
+              "RelativeToolTip": "Magaz\\Models\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:45:04.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Header.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Shared\\Header.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Shared\\Header.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Shared\\Header.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Shared\\Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:00:13.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:59:39.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "reviews.css",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\wwwroot\\css\\reviews.css",
+              "RelativeDocumentMoniker": "Magaz\\wwwroot\\css\\reviews.css",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\wwwroot\\css\\reviews.css",
+              "RelativeToolTip": "Magaz\\wwwroot\\css\\reviews.css",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-30T07:57:32.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T09:01:13.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Magaz\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Magaz\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:00:31.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T09:01:16.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:35:10.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Autorization.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Account\\Autorization.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Account\\Autorization.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Account\\Autorization.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Account\\Autorization.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:36:40.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TehnicalShopContext.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\TehnicalShopContext.cs",
+              "RelativeDocumentMoniker": "Magaz\\Models\\TehnicalShopContext.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\TehnicalShopContext.cs",
+              "RelativeToolTip": "Magaz\\Models\\TehnicalShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:19:32.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Magaz\\Models\\User.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\User.cs",
+              "RelativeToolTip": "Magaz\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:33:50.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateUser.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\CreateUser.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\CreateUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T07:10:38.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalesReportsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\SalesReportsController.cs",
+              "RelativeDocumentMoniker": "Magaz\\Controllers\\SalesReportsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Controllers\\SalesReportsController.cs",
+              "RelativeToolTip": "Magaz\\Controllers\\SalesReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:19:28.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserApiService.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Services\\UserApiService.cs",
+              "RelativeDocumentMoniker": "Magaz\\Services\\UserApiService.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Services\\UserApiService.cs",
+              "RelativeToolTip": "Magaz\\Services\\UserApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:27:30.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Magaz\\Models\\RegisterDto.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\RegisterDto.cs",
+              "RelativeToolTip": "Magaz\\Models\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:39:27.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Magaz\\Models\\ProductViewModel.cs",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Models\\ProductViewModel.cs",
+              "RelativeToolTip": "Magaz\\Models\\ProductViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA7wCwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:09:55.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAGUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T08:00:32.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:42:21.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\CreateCategory.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\CreateCategory.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T11:02:49.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\Product.cshtml",
+              "RelativeDocumentMoniker": "Magaz\\Views\\Admin\\Product.cshtml",
+              "ToolTip": "D:\\kyrsovaya\\kweb\\Magaz\\Magaz\\Views\\Admin\\Product.cshtml",
+              "RelativeToolTip": "Magaz\\Views\\Admin\\Product.cshtml",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAgwJkAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:51:59.594Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

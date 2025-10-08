@@ -1,0 +1,57 @@
+﻿@model Magaz.Models.Order
+
+<h2>Детали заказа</h2>
+<p><strong>Дата:</strong> @Model.Date.ToString("dd.MM.yyyy HH:mm")</p>
+<p><strong>Общая сумма:</strong> @Model.TotalSum руб.</p>
+
+<h3>Товары в заказе</h3>
+
+@if (Model.OrderItems == null || !Model.OrderItems.Any())
+{
+    <p>Нет информации о купленных товарах.</p>
+}
+else
+{
+    <div class="container py-3">
+        <div class="row g-4">
+            @foreach (var item in Model.OrderItems)
+            {
+                var product = item.Product;
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4">
+                        <img src="@product?.ProductUrl" class="card-img-top p-3" alt="@product?.Name"
+                             style="height: 200px; object-fit: contain;">
+                        <div class="card-body">
+                            <h6 class="card-title">@product?.Name</h6>
+                            <p class="card-text text-success fw-bold">@item.Price.ToString("N2") ₽</p>
+                            <p class="card-text">
+                                <strong>Количество:</strong> @item.Quantity <br />
+                                <strong>Сумма:</strong> @((item.Price * item.Quantity).ToString("N2")) руб.
+                            </p>
+
+                            <!-- Блок для отзывов -->
+                            @{
+                                var reviewedProductIds = ViewBag.ReviewedProductIds as List<int> ?? new List<int>();
+                                var hasReviewed = product != null && reviewedProductIds.Contains(product.IdProduct);
+                            }
+
+                            @if (hasReviewed)
+                            {
+                                <div class="alert alert-success mb-0">
+                                    <small><i class="fas fa-check me-1"></i>Вы уже оставили отзыв</small>
+                                </div>
+                            }
+                            else if (product != null)
+                            {
+                                <a href="@Url.Action("ReviewsList", "Reviews", new { productId = product.IdProduct })"
+                                   class="btn btn-primary btn-sm w-100">
+                                    <i class="fas fa-edit me-1"></i>Написать отзыв
+                                </a>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}

@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Авторизация";
+}
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <li>@error.ErrorMessage</li>
+            }
+        </ul>
+    </div>
+}
+<div class="d-flex justify-content-center align-items-center vh-100 bg-light">
+    <div class="col-md-4 p-4 shadow rounded bg-white">
+        <h2 class="text-center mb-4">Вход</h2>
+        <<form asp-controller="Account" asp-action="Autorization" method="post">
+            <div class="form-group mb-3">
+                <label for="Email" class="form-label">Email</label>
+                <input type="email" class="form-control form-control-lg" id="Email" name="Email" required />
+            </div>
+            <div class="form-group mb-3">
+                <label for="Password" class="form-label">Пароль</label>
+                <input type="password" class="form-control form-control-lg" id="Password" name="Password" required />
+            </div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <a asp-controller="Account" asp-action="ForgotPassword" class="small">Забыли пароль?</a>
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-dark text-white">Войти</button>
+            </div>
+        </form>
+    </div>
+</div>

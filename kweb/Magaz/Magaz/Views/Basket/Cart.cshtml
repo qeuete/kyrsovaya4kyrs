@@ -1,0 +1,259 @@
+﻿@model IEnumerable<Magaz.Models.CartItem>
+
+<h2>Корзина</h2>
+
+@if (!Model.Any())
+{
+    <div class="empty-cart">
+        <i class="fas fa-shopping-cart fa-4x mb-3"></i>
+        <p>Ваша корзина пуста</p>
+        <a asp-controller="Catalog" asp-action="Catalog" class="btn btn-primary">Перейти к покупкам</a>
+    </div>
+}
+else
+{
+    <div class="cart-container">
+        <table class="table table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Товар</th>
+                    <th>Цена</th>
+                    <th>Количество</th>
+                    <th>Итого</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>
+                            @if (item.Product != null)
+                            {
+                                <div class="d-flex align-items-center">
+                                    @if (!string.IsNullOrEmpty(item.Product.ProductUrl))
+                                    {
+                                        <img src="@item.Product.ProductUrl" alt="@item.Product.Name"
+                                             class="cart-product-image me-3" style="width: 80px; height: 80px; object-fit: cover;">
+                                    }
+                                    <div>
+                                        <a href="@Url.Action("DetailsProduct", "Catalog", new { id = item.Product.IdProduct })"
+                                           class="text-decoration-none text-dark fw-bold">
+                                            @item.Product.Name
+                                        </a>
+                                        <br>
+                                        <small class="text-muted">@item.Product.Brand</small>
+                                    </div>
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-danger">Товар не найден</span>
+                            }
+                        </td>
+                        <td class="align-middle">
+                            <span class="fw-bold">@(item.Product?.Price.ToString("F2") ?? "0.00") руб.</span>
+                        </td>
+                        <td class="align-middle">
+                            <div class="quantity-controls">
+                                <form asp-controller="Basket" asp-action="UpdateQuantity" method="post" class="d-inline">
+                                    <input type="hidden" name="cartItemId" value="@item.IdCartItem" />
+                                    <div class="d-flex align-items-center">
+                                        <button type="submit" name="quantity" value="@(item.Quantity - 1)"
+                                                class="btn btn-outline-secondary btn-sm @(item.Quantity <= 1 ? "disabled" : "")"
+                                                style="width: 35px; height: 35px;">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="mx-2 fw-bold" style="min-width: 30px; text-align: center;">
+                                            @item.Quantity
+                                        </span>
+                                        <button type="submit" name="quantity" value="@(item.Quantity + 1)"
+                                                class="btn btn-outline-secondary btn-sm"
+                                                style="width: 35px; height: 35px;">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </td>
+                        <td class="align-middle">
+                            <span class="fw-bold text-primary">
+                                @((item.Product?.Price * item.Quantity)?.ToString("F2") ?? "0.00") руб.
+                            </span>
+                        </td>
+                        <td class="align-middle">
+                            <form asp-controller="Basket" asp-action="RemoveFromCart" method="post" class="d-inline">
+                                <input type="hidden" name="cartItemId" value="@item.IdCartItem" />
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    <i class="fas fa-trash"></i> Удалить
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="cart-summary">
+            <div class="row">
+                <div class="col-md-6">
+                    <a asp-controller="Catalog" asp-action="Catalog" class="btn btn-outline-primary">
+                        <i class="fas fa-arrow-left me-2"></i>Продолжить покупки
+                    </a>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="total-amount">
+                        <h4>Общая сумма: <span class="text-success">@Model.Sum(ci => ci.Product?.Price * ci.Quantity ?? 0).ToString("F2") руб.</span></h4>
+                    </div>
+                    <button type="button" class="btn btn-success btn-lg mt-2" data-bs-toggle="modal" data-bs-target="#addressModal">
+                        <i class="fas fa-check me-2"></i>Оформить заказ
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Модальное окно выбора адреса -->
+    <div class="modal fade" id="addressModal" tabindex="-1" aria-labelledby="addressModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <form id="addressForm">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="addressModalLabel">Выберите адрес доставки</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="addressList" class="mb-3">
+                            <p>Загрузка адресов...</p>
+                        </div>
+
+                        <hr>
+
+                        <h6>Добавить новый адрес</h6>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="city" placeholder="Город">
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="street" placeholder="Улица">
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="house" placeholder="Дом">
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="apartament" placeholder="Квартира (необязательно)">
+                        </div>
+                        <div class="mb-2">
+                            <textarea class="form-control" id="courierComment" placeholder="Комментарий курьеру"></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                        <button type="submit" class="btn btn-success">Продолжить</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+}
+
+<style>
+    .empty-cart {
+        text-align: center;
+        padding: 60px 0;
+        color: #6c757d;
+    }
+
+    .cart-product-image {
+        border-radius: 8px;
+        border: 1px solid #dee2e6;
+    }
+
+    .quantity-controls .input-group {
+        margin: 0 auto;
+    }
+
+    .cart-summary {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 30px;
+    }
+
+    .total-amount {
+        margin-bottom: 15px;
+    }
+
+    .quantity-controls .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+    }
+
+        .quantity-controls .btn i {
+            font-size: 12px;
+        }
+</style>
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", async function () {
+
+            const addressList = document.getElementById("addressList");
+
+            // Загружаем адреса пользователя при открытии модалки
+            const modal = document.getElementById("addressModal");
+            modal.addEventListener('show.bs.modal', async function () {
+                const response = await fetch('/Profile/GetUserAddresses'); // создадим этот action ниже
+                const data = await response.json();
+                if (data.length === 0) {
+                    addressList.innerHTML = "<p>У вас нет сохранённых адресов.</p>";
+                } else {
+                    addressList.innerHTML = data.map(a => `
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="addressId" value="${a.idAddress}" id="addr${a.idAddress}">
+                            <label class="form-check-label" for="addr${a.idAddress}">
+                                ${a.city}, ${a.street}, ${a.house}${a.apartament ? ', кв. ' + a.apartament : ''}
+                            </label>
+                        </div>
+                    `).join('');
+                }
+            });
+
+            // При подтверждении
+            document.getElementById("addressForm").addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                let selected = document.querySelector('input[name="addressId"]:checked');
+                let addressId = selected ? selected.value : null;
+
+                // Если выбран новый адрес
+                if (!addressId) {
+                    const newAddress = {
+                        city: document.getElementById("city").value,
+                        street: document.getElementById("street").value,
+                        house: document.getElementById("house").value,
+                        apartament: document.getElementById("apartament").value,
+                        courierComment: document.getElementById("courierComment").value
+                    };
+
+                    const res = await fetch('/Profile/AddAddressAjax', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(newAddress)
+                    });
+
+                    const result = await res.json();
+                    if (!result.success) {
+                        alert("Ошибка при сохранении адреса");
+                        return;
+                    }
+                    addressId = result.addressId;
+                }
+
+                // Переход на Checkout с адресом
+                window.location.href = `/Order/Checkout?addressId=${addressId}`;
+            });
+        });
+    </script>
+}

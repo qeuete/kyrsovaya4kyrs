@@ -1,0 +1,54 @@
+﻿@model Magaz.Models.User
+@{
+    ViewData["Title"] = "Редактирование пользователя";
+}
+
+<h2>Редактировать пользователя</h2>
+<form asp-action="EditUser" method="post">
+    <input type="hidden" asp-for="IdUser" />
+
+    <div class="form-group">
+        <label>Фамилия</label>
+        <input asp-for="Surname" class="form-control" />
+        <span asp-validation-for="Surname" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label>Имя</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label>Отчество</label>
+        <input asp-for="MiddleName" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label>Новый пароль (необязательно)</label>
+        <input type="password" name="Password" class="form-control" placeholder="Оставьте пустым, если не нужно менять" />
+        <small class="form-text text-muted">
+            Пароль должен содержать не менее 6 символов и хотя бы один специальный символ.
+        </small>
+        @if (ViewData.ModelState["Password"]?.Errors?.Count > 0)
+        {
+            <span class="text-danger">@ViewData.ModelState["Password"].Errors[0].ErrorMessage</span>
+        }
+    </div>
+    <div class="form-group">
+        <label>Роль</label>
+        <select asp-for="RoleId" class="form-control" asp-items="ViewBag.Roles"></select>
+    </div>
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+        <a asp-action="Users" class="btn btn-secondary">Отмена</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}   

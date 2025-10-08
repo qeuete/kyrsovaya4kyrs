@@ -1,0 +1,679 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kyrsovaya\\API\\Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\computerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\computerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\favoriteitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\favoriteitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\audiodevicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\audiodevicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\cartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\cartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\tehnicalshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\tehnicalshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\laptopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\laptopscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\salesreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\salesreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\useraddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\useraddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\useraddressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\useraddressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\tvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\tvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\tabletscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\tabletscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\favoriteitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\favoriteitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\phonescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\phonescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\tv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\tv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\audiodevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\audiodevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\models\\tablet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\models\\tablet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|d:\\kyrsovaya\\api\\api\\api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB11275-39F6-46DB-9CA2-E1A8FD40201B}|Api\\Api.csproj|solutionrelative:api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\ReviewsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAQwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:32:37.415Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Review.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Review.cs",
+              "RelativeToolTip": "Api\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:20:17.121Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FavoriteItemsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\FavoriteItemsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\FavoriteItemsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\FavoriteItemsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\FavoriteItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:39:37.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompareController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CompareController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\CompareController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CompareController.cs",
+              "RelativeToolTip": "Api\\Controllers\\CompareController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T09:58:22.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:39:58.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderItemsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\OrderItemsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\OrderItemsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\OrderItemsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\OrderItemsController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAUwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:22:47.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AudioDevicesController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\AudioDevicesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\AudioDevicesController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\AudioDevicesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\AudioDevicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:42:08.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Api\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:44:01.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Order.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Order.cs",
+              "RelativeToolTip": "Api\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:24:54.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComputersController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ComputersController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\ComputersController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ComputersController.cs",
+              "RelativeToolTip": "Api\\Controllers\\ComputersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:42:46.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\CreateReviewDto.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\CreateReviewDto.cs",
+              "RelativeToolTip": "Api\\Models\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:42:18.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartItemsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CartItemsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\CartItemsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CartItemsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\CartItemsController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAUwK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:38:35.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\User.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\User.cs",
+              "RelativeToolTip": "Api\\Models\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCcAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T18:03:17.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "Api\\Program.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Program.cs",
+              "RelativeToolTip": "Api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:16:35.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Product.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Product.cs",
+              "RelativeToolTip": "Api\\Models\\Product.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA/wDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:44:07.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAuwKMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:43:20.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TabletsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\TabletsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\TabletsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\TabletsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\TabletsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:48:16.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserAddressesController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\UserAddressesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\UserAddressesController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\UserAddressesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\UserAddressesController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAswGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:49:21.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:41:46.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TehnicalShopContext.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\TehnicalShopContext.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\TehnicalShopContext.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\TehnicalShopContext.cs",
+              "RelativeToolTip": "Api\\Models\\TehnicalShopContext.cs",
+              "ViewState": "AgIAAKMBAAAAAAAAAAAgwLwBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:52:41.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:42:38.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Laptop.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Laptop.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Laptop.cs",
+              "RelativeToolTip": "Api\\Models\\Laptop.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:23:59.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\ProductCreateDto.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\ProductCreateDto.cs",
+              "RelativeToolTip": "Api\\Models\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA3wC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:44:35.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\ProductViewModel.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\ProductViewModel.cs",
+              "RelativeToolTip": "Api\\Models\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:35:28.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LaptopsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\LaptopsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\LaptopsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\LaptopsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\LaptopsController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwGAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:43:12.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SalesReportsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\SalesReportsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\SalesReportsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\SalesReportsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\SalesReportsController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:21:48.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserAddress.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\UserAddress.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\UserAddress.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\UserAddress.cs",
+              "RelativeToolTip": "Api\\Models\\UserAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:44:12.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TvsController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\TvsController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\TvsController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\TvsController.cs",
+              "RelativeToolTip": "Api\\Controllers\\TvsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:48:45.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PhonesController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\PhonesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\PhonesController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\PhonesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\PhonesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:47:35.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FavoriteItem.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\FavoriteItem.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\FavoriteItem.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\FavoriteItem.cs",
+              "RelativeToolTip": "Api\\Models\\FavoriteItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:36:42.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Role.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Role.cs",
+              "RelativeToolTip": "Api\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T18:02:45.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Tv.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Tv.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Tv.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Tv.cs",
+              "RelativeToolTip": "Api\\Models\\Tv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:25:08.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Tablet.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Tablet.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Tablet.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Tablet.cs",
+              "RelativeToolTip": "Api\\Models\\Tablet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:25:01.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Phone.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Phone.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Phone.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Phone.cs",
+              "RelativeToolTip": "Api\\Models\\Phone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:24:10.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Computer.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Computer.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\Computer.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\Computer.cs",
+              "RelativeToolTip": "Api\\Models\\Computer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:23:44.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AudioDevice.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\AudioDevice.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\AudioDevice.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\AudioDevice.cs",
+              "RelativeToolTip": "Api\\Models\\AudioDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T10:22:52.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Api\\Models\\CartItem.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Models\\CartItem.cs",
+              "RelativeToolTip": "Api\\Models\\CartItem.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:43:52.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Api\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:41:11.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Api\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAASwBEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:38:57.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T18:34:46.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\kyrsovaya\\API\\Api\\Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Api\\appsettings.json",
+              "ToolTip": "D:\\kyrsovaya\\API\\Api\\Api\\appsettings.json",
+              "RelativeToolTip": "Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T18:32:19.077Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

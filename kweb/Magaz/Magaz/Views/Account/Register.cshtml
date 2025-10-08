@@ -1,0 +1,52 @@
+﻿@model Magaz.Models.RegisterDto
+@{
+    ViewData["Title"] = "Регистрация";
+}
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <li>@error.ErrorMessage</li>
+            }
+        </ul>
+    </div>
+}
+
+<div class="d-flex justify-content-center align-items-center vh-100 bg-light">
+    <div class="col-md-5 p-4 shadow rounded bg-white">
+        <h2 class="text-center mb-4">Регистрация</h2>
+        <form asp-controller="Account" asp-action="Register" method="post">
+            <div class="form-group mb-3">
+                <label>Email</label>
+                <input asp-for="Email" class="form-control form-control-lg" required />
+            </div>
+            <div class="form-group mb-3">
+                <label>Фамилия</label>
+                <input asp-for="Surname" class="form-control form-control-lg" required />
+            </div>
+            <div class="form-group mb-3">
+                <label>Имя</label>
+                <input asp-for="Name" class="form-control form-control-lg" required />
+            </div>
+            <div class="form-group mb-3">
+                <label>Отчество (не обязательно)</label>
+                <input asp-for="MiddleName" class="form-control form-control-lg" />
+            </div>
+            <div class="form-group mb-3">
+                <label>Пароль</label>
+                <input asp-for="Password" type="password" class="form-control form-control-lg" required />
+                <small class="text-muted">Минимум 6 символов и 1 спецсимвол</small>
+            </div>
+            <div class="form-group mb-3">
+                <label>Подтверждение пароля</label>
+                <input asp-for="ConfirmPassword" type="password" class="form-control form-control-lg" required />
+            </div>
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">Зарегистрироваться</button>
+            </div>
+        </form>
+    </div>
+</div>

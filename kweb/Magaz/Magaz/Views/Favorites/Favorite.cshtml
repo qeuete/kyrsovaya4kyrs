@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Magaz.Models.FavoriteItem>
+
+@{
+    ViewData["Title"] = "Мои избранные товары";
+}
+
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info mt-3">Ваш список избранного пуст</div>
+    }
+    else
+    {
+        <div class="row mt-3">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="@item.Product?.ProductUrl" class="card-img-top p-2" alt="@item.Product?.Name">
+                        <div class="card-body">
+                            <h5 class="card-title">@item.Product?.Name</h5>
+                            <p class="card-text text-success">@item.Product?.Price.ToString("N2") ₽</p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <div class="d-flex justify-content-between">
+                                <a href="@Url.Action("DetailsProduct", "Catalog", new { id = item.ProductId })"
+                                   class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-info-circle"></i> Подробнее
+                                </a>
+                                <form asp-action="RemoveFromFavorites" method="post">
+                                    <input type="hidden" name="id" value="@item.IdFavoriteItem" />
+                                    <button type="submit" class="btn btn-sm btn-outline-danger">
+                                        <i class="fas fa-trash-alt"></i> Удалить
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

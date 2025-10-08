@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Magaz.Models.Order>
+
+<h2>Мои заказы</h2>
+
+<form method="get" asp-action="List" class="mb-3">
+    <input type="text" name="search" placeholder="Поиск по товару" class="form-control" />
+    <label>От: <input type="date" name="startDate" class="form-control" /></label>
+    <label>До: <input type="date" name="endDate" class="form-control" /></label>
+    <button type="submit" class="btn btn-primary mt-2">Применить</button>
+</form>
+
+@if (!Model.Any())
+{
+    <p>Заказы не найдены.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Сумма</th>
+                <th>Товары</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.Date.ToString("dd.MM.yyyy HH:mm")</td>
+                    <td>@order.TotalSum.ToString("F2") руб.</td>
+                    <td>
+                        @foreach (var item in order.OrderItems)
+                        {
+                            <div>@item.Product?.Name x @item.Quantity</div>
+                        }
+                    </td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@order.IdOrder">Подробнее</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

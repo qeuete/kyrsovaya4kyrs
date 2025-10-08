@@ -1,0 +1,33 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Api.Models;
+
+public partial class Tablet
+{
+    public int IdTable { get; set; }
+
+    public decimal ScreenSize { get; set; }
+
+    public string ScreenType { get; set; } = null!;
+
+    public string Os { get; set; } = null!;
+
+    public string OsVersion { get; set; } = null!;
+
+    public string Storage { get; set; } = null!;
+
+    public decimal Length { get; set; }
+
+    public decimal Width { get; set; }
+
+    public decimal Height { get; set; }
+
+    public decimal Weight { get; set; }
+
+    public string ChargingInterface { get; set; } = null!;
+
+    public int ProductId { get; set; }
+
+    public virtual Product Product { get; set; } = null!;
+}

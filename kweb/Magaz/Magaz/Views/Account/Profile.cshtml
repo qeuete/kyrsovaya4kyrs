@@ -1,0 +1,204 @@
+﻿@model Magaz.Models.User
+
+@{
+    ViewBag.Title = "Профиль";
+}
+@section styles {
+    <link rel="stylesheet" href="~/css/profile.css" />
+}
+@section scripts {
+    <script src="~/js/profile.js"></script>
+}
+
+
+<div class="profile-container">
+    <!-- Левое меню -->
+    <div class="profile-sidebar">
+        <div class="profile-avatar">
+            <div class="avatar-placeholder">
+                @Model.Name[0]@(Model.Surname?[0])
+            </div>
+            <h3>@Model.Name @Model.Surname</h3>
+        </div>
+
+        <nav class="profile-nav">
+            <a href="#" id="tabData" class="nav-item active">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                Личные данные
+            </a>
+            <a href="#" id="tabAddresses" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Адреса
+            </a>
+        </nav>
+    </div>
+
+
+    <!-- Основная область -->
+    <div class="profile-content">
+
+        <!-- Вкладка Данные -->
+        <div id="dataTabContent" class="tab-content active">
+            <div class="tab-header">
+                <h2>Личные данные</h2>
+                <p>Управление вашей личной информацией</p>
+            </div>
+
+            <form asp-action="UpdateProfile" asp-controller="Profile" method="post" class="profile-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="Email" value="@Model.Email" required class="form-input" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Пароль</label>
+                        <input type="password" name="Password" placeholder="Новый пароль" class="form-input" />
+                        <span class="input-hint">Оставьте пустым, если не хотите менять</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Фамилия</label>
+                        <input type="text" name="Surname" value="@Model.Surname" required class="form-input" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Имя</label>
+                        <input type="text" name="Name" value="@Model.Name" required class="form-input" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Отчество</label>
+                        <input type="text" name="MiddleName" value="@Model.MiddleName" class="form-input" />
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Сохранить изменения</button>
+            </form>
+
+        </div>
+
+        <!-- Вкладка Адреса -->
+        <div id="addressesTabContent" class="tab-content">
+            <div class="tab-header">
+                <h2>Адреса доставки</h2>
+                <p>Управление вашими адресами доставки</p>
+            </div>
+
+            <div id="addressesList" class="addresses-grid">
+                @if (ViewBag.Addresses != null && (ViewBag.Addresses as List<Magaz.Models.UserAddress>).Count > 0)
+                {
+                    foreach (var addr in (ViewBag.Addresses as List<Magaz.Models.UserAddress>))
+                    {
+                        <div class="address-card" data-id="@addr.IdAddress">
+                            <div class="address-card-header">
+                                <div class="address-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="address-actions">
+                                    <button class="btn-icon btn-edit" title="Редактировать">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                                        </svg>
+                                    </button>
+                                    <form method="post" asp-action="DeleteAddress" asp-controller="Profile">
+                                     <input type="hidden" name="id" value="@addr.IdAddress" />
+                                    <button type="submit" class="btn-icon btn-delete">Удалить">"
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M3 6h18"></path>
+                                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                                        </svg>
+                                    </button>
+                                            </form>
+                                </div>
+                            </div>
+                            <div class="address-details">
+                                <p class="address-main">@addr.City, @addr.Street, д. @addr.House@(!string.IsNullOrEmpty(addr.Apartament) ? $", кв. {addr.Apartament}" : "")</p>
+                                @if (!string.IsNullOrEmpty(addr.CourierComment))
+                                {
+                                    <p class="address-comment">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                        </svg>
+                                        @addr.CourierComment
+                                    </p>
+                                }
+                            </div>
+                         </div>
+                    }
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <h3>Нет добавленных адресов</h3>
+                        <p>Добавьте свой первый адрес для удобства оформления заказов</p>
+                    </div>
+                }
+            </div>
+
+            <div class="add-address-section">
+                <button id="addAddressBtn" class="btn-outline">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Добавить новый адрес
+                </button>
+
+                <div id="newAddressForm" class="address-form" style="display:none;">
+                    <h3>Добавить адрес</h3>
+
+                    <form asp-action="AddAddress" asp-controller="Profile" method="post" id="addressForm" class="address-form">
+                        <input type="hidden" id="IdAddress" name="IdAddress" value="0" />
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="City">Город *</label>
+                                <input type="text" id="City" name="City" placeholder="Введите город" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="Street">Улица *</label>
+                                <input type="text" id="Street" name="Street" placeholder="Введите улицу" required />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="House">Дом *</label>
+                                <input type="text" id="House" name="House" placeholder="Номер дома" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="Apartament">Квартира</label>
+                                <input type="text" id="Apartament" name="Apartament" placeholder="Номер квартиры" />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="CourierComment">Комментарий для курьера</label>
+                            <textarea id="CourierComment" name="CourierComment" placeholder="Особенности подъезда, код домофона и т.д." rows="3"></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn-secondary" id="cancelAddressForm">Отмена</button>
+                            <button type="submit" class="btn-primary">Сохранить адрес</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

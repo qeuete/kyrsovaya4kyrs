@@ -1,0 +1,21 @@
+﻿@model Magaz.Models.Category
+
+@{
+    ViewData["Title"] = "Создание категории";
+}
+
+<h2>Создать категорию</h2>
+
+<form asp-action="CreateCategory" method="post">
+    <div class="form-group">
+        <label for="NameCategory">Название категории</label>
+        <input type="text" id="NameCategory" name="NameCategory" class="form-control" value="@Model?.NameCategory" required />
+        <span asp-validation-for="NameCategory" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Создать</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

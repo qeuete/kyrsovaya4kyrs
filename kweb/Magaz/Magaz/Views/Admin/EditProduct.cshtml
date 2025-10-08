@@ -1,0 +1,118 @@
+﻿@model Magaz.Models.ProductViewModel
+
+<h2>Редактировать товар</h2>
+
+<form asp-action="EditProduct" asp-route-id="@Model.IdProduct" method="post">
+    <input type="hidden" name="IdProduct" value="@Model.IdProduct" />
+
+    <div class="form-group">
+        <label for="Name">Название товара</label>
+        <input type="text" id="Name" name="Name" class="form-control" value="@Model.Name" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="Description">Описание</label>
+        <textarea id="Description" name="Description" class="form-control" required>@Model.Description</textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="Price">Цена</label>
+        <input type="number" id="Price" name="Price" class="form-control" value="@Model.Price" required />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <!-- ====== ОБЯЗАТЕЛЬНО ДЛЯ РЕДАКТИРОВАНИЯ ТОВАРА ====== -->
+    <div class="form-group">
+        <label for="CategoryId">Категория</label>
+        <select id="CategoryId" name="CategoryId" class="form-control" onchange="toggleFields()" required asp-items="ViewBag.Categories"></select>
+    </div>
+
+    <!-- Характеристики по категориям -->
+    <!-- Laptop -->
+    <div id="Category_1" class="d-none">
+        <h4>Характеристики ноутбука</h4>
+        <input type="text" name="CPU" placeholder="CPU" class="form-control" value="@ViewBag.Laptop?.Cpu" />
+        <input type="text" name="GPU" placeholder="GPU" class="form-control" value="@ViewBag.Laptop?.Gpu" />
+        <input type="number" name="RAM" placeholder="RAM (ГБ)" class="form-control" value="@ViewBag.Laptop?.Ram" />
+        <input type="text" name="Storage" placeholder="Storage" class="form-control" value="@ViewBag.Laptop?.Storage" />
+        <input type="text" name="Os" placeholder="OS" class="form-control" value="@ViewBag.Laptop?.Os" />
+        <input type="text" name="ScreenSize" placeholder="Screen Size" class="form-control" value="@ViewBag.Laptop?.ScreenSize" />
+    </div>
+
+    <!-- Computer -->
+    <div id="Category_2" class="d-none">
+        <h4>Характеристики компьютера</h4>
+        <input type="text" name="CPU" placeholder="CPU" class="form-control" value="@ViewBag.Computer?.Cpu" />
+        <input type="text" name="GPU" placeholder="GPU" class="form-control" value="@ViewBag.Computer?.Gpu" />
+        <input type="number" name="RAM" placeholder="RAM (ГБ)" class="form-control" value="@ViewBag.Computer?.Ram" />
+        <input type="text" name="Storage" placeholder="Storage (SSD/HDD)" class="form-control" value="@ViewBag.Computer?.Storage" />
+        <input type="text" name="Motherboard" placeholder="Motherboard" class="form-control" value="@ViewBag.Computer?.Motherboard" />
+        <input type="text" name="Os" placeholder="OS" class="form-control" value="@ViewBag.Computer?.Os" />
+    </div>
+
+    <!-- Phone -->
+    <div id="Category_3" class="d-none">
+        <h4>Характеристики телефона</h4>
+        <input type="text" name="ScreenSize" placeholder="Screen Size" class="form-control" value="@ViewBag.Phone?.ScreenSize" />
+        <input type="text" name="ScreenType" placeholder="Screen Type" class="form-control" value="@ViewBag.Phone?.ScreenType" />
+        <input type="text" name="Os" placeholder="OS" class="form-control" value="@ViewBag.Phone?.Os" />
+        <input type="text" name="OsVersion" placeholder="OS Version" class="form-control" value="@ViewBag.Phone?.OsVersion" />
+        <input type="text" name="Storage" placeholder="Storage" class="form-control" value="@ViewBag.Phone?.Storage" />
+        <input type="text" name="ChargingInterface" placeholder="Charging Interface" class="form-control" value="@ViewBag.Phone?.ChargingInterface" />
+    </div>
+
+    <!-- TV -->
+    <div id="Category_4" class="d-none">
+        <h4>Характеристики телевизора</h4>
+        <input type="text" name="ScreenSize" placeholder="Screen Size" class="form-control" value="@ViewBag.TV?.ScreenSize" />
+        <input type="text" name="ScreenType" placeholder="Screen Type" class="form-control" value="@ViewBag.TV?.ScreenType" />
+        <input type="text" name="Resolution" placeholder="Resolution" class="form-control" value="@ViewBag.TV?.ScreenResolution" />
+        <input type="text" name="SmartTv" placeholder="Smart TV" class="form-control" value="@ViewBag.TV?.SmartTv" />
+        <input type="number" name="Ports" placeholder="Ports" class="form-control" value="@ViewBag.TV?.Ports" />
+    </div>
+
+    <!-- AudioDevice -->
+    <div id="Category_5" class="d-none">
+        <h4>Характеристики аудиоустройства</h4>
+        <input type="text" name="AudioType" placeholder="Type" class="form-control" value="@ViewBag.AudioDevice?.AudioType" />
+        <input type="number" name="Power" placeholder="Power" class="form-control" value="@ViewBag.AudioDevice?.Power" />
+        <input type="text" name="Connectivity" placeholder="Connectivity" class="form-control" value="@ViewBag.AudioDevice?.Connectivity" />
+    </div>
+
+    <!-- Tablet -->
+    <div id="Category_6" class="d-none">
+        <h4>Характеристики планшета</h4>
+        <input type="text" name="ScreenSize" placeholder="Screen Size" class="form-control" value="@ViewBag.Tablet?.ScreenSize" />
+        <input type="text" name="ScreenType" placeholder="Screen Type" class="form-control" value="@ViewBag.Tablet?.ScreenType" />
+        <input type="text" name="Os" placeholder="OS" class="form-control" value="@ViewBag.Tablet?.Os" />
+        <input type="text" name="OsVersion" placeholder="OS Version" class="form-control" value="@ViewBag.Tablet?.OsVersion" />
+        <input type="text" name="Storage" placeholder="Storage" class="form-control" value="@ViewBag.Tablet?.Storage" />
+        <input type="text" name="ChargingInterface" placeholder="Charging Interface" class="form-control" value="@ViewBag.Tablet?.ChargingInterface" />
+    </div>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+        <a href="@Url.Action("Product", "Admin")" class="btn btn-secondary">Отмена</a>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        function toggleFields() {
+            document.querySelectorAll('[id^="Category_"]').forEach(div => div.classList.add("d-none"));
+            let categoryId = document.getElementById("CategoryId").value;
+            if (categoryId) {
+                let block = document.getElementById("Category_" + categoryId);
+                if (block) block.classList.remove("d-none");
+            }
+        }
+
+        // Инициализация выбранной категории при загрузке страницы
+        window.onload = function() {
+            toggleFields();
+        };
+    </script>
+    <partial name="_ValidationScriptsPartial" />
+}

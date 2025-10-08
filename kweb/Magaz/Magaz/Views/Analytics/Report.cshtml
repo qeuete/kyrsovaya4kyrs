@@ -1,0 +1,141 @@
+﻿@model Magaz.Models.AnalyticsReportViewModel
+@{
+    ViewData["Title"] = "Аналитика продаж";
+}
+@section styles {
+    <link rel="stylesheet" href="~/css/report.css" />
+}
+@section scripts {
+    <script src="~/js/report.js"></script>
+}
+    <div class="dashboard-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-5 fw-bold"><i class="bi bi-graph-up"></i> Аналитика продаж</h1>
+                    <p class="lead mb-0">Статистика и аналитика по продажам вашего магазина</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <span class="badge bg-light text-dark fs-6 p-2">
+                        <i class="bi bi-calendar-range"></i>
+                        @Model.PeriodStart.ToString("dd.MM.yyyy") - @Model.PeriodEnd.ToString("dd.MM.yyyy")
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Фильтры -->
+        <div class="filter-card">
+            <form method="get">
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold">Дата начала</label>
+                        <input type="date" name="start" class="form-control" value="@Model.PeriodStart.ToString("yyyy-MM-dd")" />
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold">Дата окончания</label>
+                        <input type="date" name="end" class="form-control" value="@Model.PeriodEnd.ToString("yyyy-MM-dd")" />
+                    </div>
+                    <div class="col-md-4 d-flex align-items-end">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-funnel"></i> Применить фильтр
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Статистика -->
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(76, 201, 240, 0.1); color: #4cc9f0;">
+                        <i class="bi bi-cart-check"></i>
+                    </div>
+                    <div class="stat-value text-primary">@Model.TotalOrders</div>
+                    <div class="stat-label">Всего заказов</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(67, 97, 238, 0.1); color: #4361ee;">
+                        <i class="bi bi-currency-ruble"></i>
+                    </div>
+                    <div class="stat-value text-primary">@Model.TotalRevenue ₽</div>
+                    <div class="stat-label">Общая выручка</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(58, 12, 163, 0.1); color: #3a0ca3;">
+                        <i class="bi bi-box-seam"></i>
+                    </div>
+                    <div class="stat-value text-primary">@Model.TotalProductsSold</div>
+                    <div class="stat-label">Товаров продано</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Топ товары -->
+        <div class="table-container">
+            <h4 class="section-title">
+                <i class="bi bi-trophy" style="color: #FFD700;"></i> Топ продаваемых товаров
+                <span class="product-badge ms-2">@Model.TopProducts.Count()</span>
+            </h4>
+
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Товар</th>
+                            <th>Количество</th>
+                            <th>Выручка</th>>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.TopProducts.Any())
+                        {
+                            int rank = 1;
+                            foreach (var product in Model.TopProducts)
+                            {
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <span class="fw-bold text-primary me-2">#@rank</span>
+                                            @product.ProductName
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="fw-semibold">@product.Quantity</span> шт.
+                                    </td>
+                                    <td>
+                                        <span class="fw-bold text-success">@product.Revenue ₽</span>
+                                    </td>
+                                </tr>
+                                rank++;
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="4" class="text-center py-4 text-muted">
+                                    <i class="bi bi-inbox display-4 d-block mb-2"></i>
+                                    Нет данных для отображения
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- График -->
+        <div class="chart-container">
+            <h4 class="section-title">
+                <i class="bi bi-bar-chart" style="color: #4361ee;"></i> Визуализация продаж
+            </h4>
+            <canvas id="salesChart" height="100"></canvas>
+        </div>
+    </div>
